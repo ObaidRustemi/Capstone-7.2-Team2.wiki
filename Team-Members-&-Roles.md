@@ -1,6 +1,6 @@
 ### Team Members
  
-Kenia -- Scrum Master
+<p>Kenia -- Scrum Master<p>
 Obaid -- Design Lead
 Carlo -- Technical Lead
 Jonathan -- Dev Lead
