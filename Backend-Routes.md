@@ -6,4 +6,4 @@ Backend Routes Table
 | GET  | Artwork | INDEX | /artwork|           
 | GET  | Artwork | SHOW | /artwork/:id|         
 | DELETE  | Artwork | DESTROY | /artwork/:id|  
-| PUT  | Artwork | INDEX | /artwork/:id|             
+| PUT  | Artwork | UPDATE | /artwork/:id|             
