@@ -30,13 +30,13 @@
 | message    | TEXT     | not null           |
 
 
-### galleries
+## galleries
 
 | Column Name | Datatype    | Constraints        |
 | ----------- | ----------- | -----------        |
 | name | TEXT        | not null          |
 | owner_id     | INT         | not null           |
-| 
+| address    | TEXT        | not null         
 
 ## gallery_request
 
