@@ -24,7 +24,13 @@
 
 | Column Name | Datatype    | Constraints        |
 | ----------- | ----------- | -----------        |
-| gallery_name | TEXT        | not null          |
-| user_id     | INT         | not null           |
+| name | TEXT        | not null          |
+| owner_id     | INT         | not null           |
 | 
 
+### gallery_images
+
+| Column Name | Datatype    | Constraints        |
+| ----------- | ----------- | -----------        |
+| gallery_id | INT       | not null          |
+| photo_url | TEXT | not null |
