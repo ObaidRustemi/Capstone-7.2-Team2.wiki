@@ -1,6 +1,6 @@
 # Backend Routes Table
 
-## Users Table 
+## Users Route
 
 | HTTP Method   | Controller | Action  |  URL        | 
 | ------------- | -----------| --------| ---------
