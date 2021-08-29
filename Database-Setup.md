@@ -11,14 +11,6 @@
 | is_gallery  | boolean     | not null    |
    
 
-### artists 
-
-| Column Name | Datatype    | Constraints        |
-| ----------- | ----------- | -----------        |
-| artist_name | TEXT        | not null           |
-| user_id     | INT         | not null           |
-| number.     | INT.        | not null.          |
-
 ### artwork 
 
 | Column Name | Datatype    | Constraints        |
