@@ -20,6 +20,16 @@
 | artist_id   | INT         | not null           |
 | image.      | TEXT        | not null.          |
 
+## artist_request
+
+| Column Name | Datatype    | Constraints        |
+| ----------- | ----------- | -----------        |
+| artist_id      | INT       | not null           |
+| owner_id     | INT       | not null           |
+| gallery_id     | INT       | not null           |
+| message    | TEXT     | not null           |
+
+
 ### galleries
 
 | Column Name | Datatype    | Constraints        |
@@ -27,6 +37,18 @@
 | name | TEXT        | not null          |
 | owner_id     | INT         | not null           |
 | 
+
+## gallery_request
+
+| Column Name | Datatype    | Constraints        |
+| ----------- | ----------- | -----------        |
+| artist_id      | INT       | not null           |
+| owner_id     | INT       | not null           |
+| gallery_id     | INT       | not null           |
+| message    | TEXT      | not null           |
+
+
+
 
 ### gallery_images
 
