@@ -1,14 +1,38 @@
 ## PSQL Database Schema
 
-### artwork
+### users 
 
-| Column Name | Datatype    | Constraints|
+| Column Name | Datatype    | Constraints |
 | ----------- | ----------- | ----------- |
-| artist_name| TEXT | not null|
-| artwork_name| TEXT | not null|
-| artwork_image | TEXT | not null |
-| dimensions | TEXT | not null|
-| for_sale| boolean |  not null   |
-| current_location | TEXT|  not null  |
+| username    | TEXT        | not null    |
+| email       | TEXT        | not null    |
+| password    | TEXT        | not null    |
+| is_artist   | BOOLEAN     | not null    |
+| is_gallery  | boolean     | not null    |
    
+
+### artists 
+
+| Column Name | Datatype    | Constraints        |
+| ----------- | ----------- | -----------        |
+| artist_name | TEXT        | not null           |
+| user_id     | INT         | not null           |
+| number.     | INT.        | not null.          |
+
+### artwork 
+
+| Column Name | Datatype    | Constraints        |
+| ----------- | ----------- | -----------        |
+| title.      | TEXT        | not null           |
+| artist_id   | INT         | not null           |
+| image.      | TEXT        | not null.          |
+
+###gallery
+
+| Column Name | Datatype    | Constraints        |
+| ----------- | ----------- | -----------        |
+| gallery_name | TEXT        | not null           |
+| user_id     | INT         | not null           |
+| contact     | INT.        | not null.          |
+
 
