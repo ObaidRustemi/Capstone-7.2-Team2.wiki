@@ -27,7 +27,7 @@
 | artist_id   | INT         | not null           |
 | image.      | TEXT        | not null.          |
 
-### gallery
+### galleries
 
 | Column Name | Datatype    | Constraints        |
 | ----------- | ----------- | -----------        |
