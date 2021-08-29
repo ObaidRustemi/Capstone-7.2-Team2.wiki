@@ -7,7 +7,7 @@
 | username    | TEXT        | not null    |
 | email       | TEXT        | not null    |
 | password    | TEXT        | not null    |
-| number.     | TEXT        | not null    |
+| phone_number      | TEXT        | not null    |
 | is_artist   | BOOLEAN     | not null    |
 | is_gallery  | boolean     | not null    |
    
