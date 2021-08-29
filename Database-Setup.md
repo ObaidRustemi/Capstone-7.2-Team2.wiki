@@ -7,6 +7,7 @@
 | username    | TEXT        | not null    |
 | email       | TEXT        | not null    |
 | password    | TEXT        | not null    |
+| number.     | TEXT        | not null    |
 | is_artist   | BOOLEAN     | not null    |
 | is_gallery  | boolean     | not null    |
    
@@ -23,8 +24,7 @@
 
 | Column Name | Datatype    | Constraints        |
 | ----------- | ----------- | -----------        |
-| gallery_name | TEXT        | not null           |
+| gallery_name | TEXT        | not null          |
 | user_id     | INT         | not null           |
-| contact     | INT.        | not null.          |
-
+| 
 
