@@ -2,4 +2,8 @@
 
 #### Finding galleries to showcase your artwork:
 
-Connecting artists to galleries/cafes/venues they can showcase their work in. Local artists could use more resources for displaying or selling their pieces. Local/up and coming artists often don't have the resources to market themselves. There is a need to get their work out there. Galleries, venues, etc. are looking for and can benefit from having new/fresh art for their shows. Networking. Many artists might not know where to start. We are providing a vehicle for new artists to market their work to a bigger audience. 
+Usually investments in art are reserved for the wealthy. Our app is trying to make investing in art more accessible on all fronts. 
+
+Artists often times do not receive a passive income (they would have to pay high fees for galleries or wait for their pieces to be sold), and some people in general would like a more accessible way to invest in the arts. 
+
+Venues are looking for ways to rent artwork instead of purchasing, and usually renting fine art is financially restrictive for them.
