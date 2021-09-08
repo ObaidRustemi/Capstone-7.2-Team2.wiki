@@ -1,3 +1,1 @@
-# ArtApp
-
-Art App aims to level the playing field by allowing beginner to intermediate investors support local burgeoning artists by investing in their artwork. Investors can buy a single share or as many shares as they want. The money paid towards the artists will both increase the value of specific artwork investors choose to put their money into, and also serve to support the artist with passive income. (Artists can also rent their artwork which will serve as an additional passive income stream) Should the artwork an investor chooses to invest in increase value, and eventually sold, the investor will be paid a share of the sale in equal proportion to the percentage they invested relative to the current price of the artwork. If a piece of artwork isnt sold within a specific time period the money will be returned to the investors 
+##Solution
