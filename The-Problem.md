@@ -1,5 +1,4 @@
 ## Detailing the Problem to Fix
 
-Usually investments in art are reserved for the wealthy. Our app is trying to make investing in art more accessible on all fronts. 
+Artists may not have enough funding to curate their art which may include renting a space, buy food or liquor, decorations etc. Getting funding can be complex if you don't have the network or the means. If you don't get funding for your work you might not be able to sell your artwork.
 
-Artists often times do not receive a passive income (they would have to pay high fees for galleries or wait for their pieces to be sold), and some people in general would like a more accessible way to invest in the arts. 
