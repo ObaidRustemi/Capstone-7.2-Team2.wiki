@@ -1,20 +1,16 @@
 ## MVP Stories
 
 ### Artist Stories
-1. As an artist, I want to be able to upload an image(s)/photo(s) of my artwork so that venues can see.
-2. As an artist, I want to have a contact form so that venues can contact me
-3. As an artist, I can see a list of galleries with openings
-4. As an artist, I can contact a venue about showcasing/buying my artwork
-5. As an artist, I can add links to my social media pages
+* As an artist, I can set up my profile and display my profile (information on the artist)
+* As an artist, I can upload an image(s)/photo(s) to my profile
+* As an artist, I can contact a venue about showcasing my artwork, or I can contact other users
+* As an artist, I can see a list of galleries 
 
 ### Venue Owner Stories
-1. As a venue, I want to be able to upload an image(s)/photo(s) of my venue so that artists can see.
-2. As a venue, I want to have a contact form so that artists can contact me
-3. As a venue, I can see a list of artists with artwork available for rent/purchase
-4. As a venue, I can contact an artist about showcasing/buying their artwork
-5. As a venue, I can add links to my social media pages
+* As a venue, I can set up my profile and display my profile (information on the venue)
+* As a venue, I can upload an image(s)/photo(s) of my venue to my profile
+* As a venue, I can contact an artist about showcasing/buying their artwork, or other users
+* As a venue, I can see a list of artists with artwork available for display/rent/purchase
 
 ### User Stories
-1. As a user, I can view an artist or venue page.
-2. As a user, I can contact an artist about purchasing their work
-3. As a user, I can contact a venue owner about renting the venue 
+* As a user, I can view an artist or venue page
