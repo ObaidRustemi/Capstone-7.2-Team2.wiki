@@ -1,1 +1,3 @@
 ##Solution
+
+We as a service provide a straightforward connection between investors and artists. Artists who are looking for help to display their artwork and make money can make a request on our website through an application process to have investors provide the means for them to hold an event. Individuals who are interested in making investments on these artists have the opportunity to make money based on their contributions by providing the artists with funds to hold the events for their artwork.
