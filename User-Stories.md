@@ -4,7 +4,8 @@
 * As an artist, I can set up my profile and display my profile (information on the artist)
 * As an artist, I can upload an image(s)/photo(s) to my profile
 * As an artist, I can contact a venue about showcasing my artwork, or I can contact other users
-* As an artist, I can see a list of galleries 
+* As an artist, I can see a list of galleries
+* As an artist, I can set up an online live showing that runs simultaneously with the gallery showing, within a limited time window 
 
 ### Venue Owner Stories
 * As a venue, I can set up my profile and display my profile (information on the venue)
